@@ -7,7 +7,7 @@ import numpy as np
 
 from xensesdk import ExampleView, Sensor
 
-SHOW_FORCE = False  # 当前型号和推理模式支持 Force6DTuned 时，可改为 True 显示三轴力
+SHOW_FORCE = False  
 
 
 def main():
